@@ -1,6 +1,5 @@
 """HelmSwap public v1 HTTP client.
 
-Verified against the 26 Nov 2026 audit fix-tree:
 GET /api/v1/quote and POST /api/v1/build-tx, plus the public
 POST /mcp tools get_trending_tokens and get_helm_score (read-only, zero-auth).
 
