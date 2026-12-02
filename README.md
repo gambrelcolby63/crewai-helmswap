@@ -2,6 +2,12 @@
 
 CrewAI tools for [HelmSwap](https://helmswap.com/developers). They quote a swap and return an **unsigned** transaction. The agent's own wallet signs and sends it. The tools never hold private keys.
 
+## Install
+
+```bash
+pip install crewai-helmswap
+```
+
 ## Usage
 
 ```python
